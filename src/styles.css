@@ -73,6 +73,9 @@
     color: var(--color-foreground);
     font-family: var(--font-sans);
   }
+  html {
+    scroll-behavior: smooth;
+  }
   h1, h2, h3, .font-display {
     font-family: var(--font-display);
     letter-spacing: -0.02em;
@@ -82,8 +85,8 @@
 
 .grid-bg {
   background-image:
-    linear-gradient(to right, oklch(0.18 0.01 0 / 0.06) 1px, transparent 1px),
-    linear-gradient(to bottom, oklch(0.18 0.01 0 / 0.06) 1px, transparent 1px);
+    linear-gradient(to right, oklch(0.18 0.01 0 / 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, oklch(0.18 0.01 0 / 0.04) 1px, transparent 1px);
   background-size: 80px 80px;
 }
 
@@ -103,11 +106,7 @@
 }
 .marquee-track { animation: marquee 30s linear infinite; }
 
-@keyframes fade-up {
-  from { opacity: 0; transform: translateY(24px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-.animate-fade-up { animation: fade-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) both; }
+
 
 @keyframes blink {
   0%, 100% { opacity: 1; }
